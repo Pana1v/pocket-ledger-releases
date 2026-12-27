@@ -1,0 +1,12 @@
+/* the app's own look: near monochrome, slightly warm */
+:root{--md-primary-fg-color:#211d1c;--md-primary-fg-color--light:#3a3433;--md-primary-fg-color--dark:#151211;--md-accent-fg-color:#9b0f3a;--md-typeset-a-color:#9b0f3a}
+[data-md-color-scheme=default]{--md-default-bg-color:#faf9f7;--md-code-bg-color:#ede9e8;--md-footer-bg-color:#211d1c;--md-footer-bg-color--dark:#151211}
+[data-md-color-scheme=slate]{--md-default-bg-color:#1a1716;--md-code-bg-color:#2a2524;--md-typeset-a-color:#f0a3b6;--md-accent-fg-color:#f0a3b6;--md-footer-bg-color:#120f0f;--md-footer-bg-color--dark:#0c0a0a}
+[data-md-color-scheme=slate] .md-button{color:#f3efee;border-color:#8b8180}[data-md-color-scheme=slate] .md-button--primary{background:#f3efee;color:#1a1716;border-color:#f3efee}
+.md-typeset h1{font-weight:800;color:inherit;letter-spacing:-.02em}.md-typeset h2{font-weight:700}
+.md-typeset .md-button{border-radius:2em;margin:0 .3em .5em 0}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:6px 0 14px;scroll-snap-type:x proximity}.shots p{display:contents}
+.shots img{width:200px;flex:none;border-radius:22px;border:1px solid #0002;scroll-snap-align:start}
+@media(min-width:1000px){.shots img{width:0;flex:1 1 0;min-width:0}}
+[data-md-color-scheme=slate] .md-typeset h1{color:#f3efee}
+@media(min-width:76.25em){.md-sidebar--primary{display:none}} /* the tabs already list every page */
