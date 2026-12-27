@@ -1,6 +1,6 @@
 # Use the app
 
-![Desktop](../images/desktop.png)
+![Desktop](images/desktop.png)
 
 - **Home:** what you spent this month, payments waiting for an answer, and what is due next.
 - **Accounts:** what you own and owe. Tap an account for its entries, or to enter its real balance.

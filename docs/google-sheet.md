@@ -4,7 +4,7 @@ Do this on a computer. Use a **new, blank sheet**. If you use one that has data,
 
 ## 1. Add the script
 1. In the sheet, choose **Extensions, Apps Script**. Always open it from this menu, because that is what attaches the script to the sheet.
-2. Delete what is there, paste in all of [sheet-script.js](../downloads/sheet-script.js) and save.
+2. Delete what is there, paste in all of [sheet-script.js](https://github.com/Pana1v/pocket-ledger-releases/raw/main/downloads/sheet-script.js) and save.
 3. Pick `setup` next to **Run** and press **Run**. Google warns that the app is not verified, because it is your own script. Choose **Advanced**, go to the project, and allow it.
 
 ## 2. Deploy it

@@ -2,7 +2,7 @@
 
 Track spending, savings, loans and investments. Your records live in your own Google Sheet, so you can open and edit every row.
 
-<p><img src="images/today.png" width="19%" alt="Home"> <img src="images/add.png" width="19%" alt="Adding a payment"> <img src="images/accounts.png" width="19%" alt="Accounts"> <img src="images/overview.png" width="19%" alt="Spending"> <img src="images/rates.png" width="19%" alt="Growth"></p>
+<p><img src="docs/images/today.png" width="19%" alt="Home"> <img src="docs/images/add.png" width="19%" alt="Adding a payment"> <img src="docs/images/accounts.png" width="19%" alt="Accounts"> <img src="docs/images/overview.png" width="19%" alt="Spending"> <img src="docs/images/rates.png" width="19%" alt="Growth"></p>
 
 *The figures in the pictures are made up.*
 
@@ -17,6 +17,8 @@ Track spending, savings, loans and investments. Your records live in your own Go
 To check a download, compare it with [SHA256SUMS.txt](downloads/SHA256SUMS.txt).
 
 ## Guide
+
+Read it at **[pana1v.github.io/pocket-ledger-releases](https://pana1v.github.io/pocket-ledger-releases/)**, or here:
 
 1. [Install](docs/install.md)
 2. [Set up your Google Sheet and connect](docs/google-sheet.md)

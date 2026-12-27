@@ -1,0 +1,18 @@
+# Rebuilds the guide at pana1v.github.io/pocket-ledger-releases when a page changes
+name: Guide
+on:
+  push:
+    branches: [main]
+    paths: [docs/**, mkdocs.yml, .github/workflows/docs.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install mkdocs-material==9.8.3
+      - run: mkdocs gh-deploy --force --strict

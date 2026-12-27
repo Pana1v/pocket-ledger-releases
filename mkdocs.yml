@@ -1,0 +1,44 @@
+site_name: Pocket ledger
+site_url: https://pana1v.github.io/pocket-ledger-releases/
+site_description: Track spending, savings, loans and investments in your own Google Sheet
+theme:
+  name: material
+  font: false
+  icon:
+    logo: material/wallet-outline
+  favicon: images/icon.svg
+  features: [navigation.tabs, navigation.footer, navigation.top, search.suggest, content.code.copy]
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle: {icon: material/weather-night, name: Dark}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle: {icon: material/weather-sunny, name: Light}
+extra:
+  social:
+    - {icon: fontawesome/brands/github, link: "https://github.com/Pana1v/pocket-ledger-releases", name: GitHub}
+  generator: false
+extra_css: [style.css]
+plugins: [search]
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+nav:
+  - Home: index.md
+  - Install: install.md
+  - Google Sheet: google-sheet.md
+  - Use the app: using.md
+  - Assistants: assistants.md
+  - Privacy: privacy.md
+  - Problems: problems.md
